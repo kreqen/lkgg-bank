@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LKGG — концептуальный цифровой банк в Ташкенте">
+  <title>LKGG — банк в твоём ритме</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="header">
+    <a class="logo" href="#top" aria-label="LKGG — на главную">
+      <span class="logo-mark">L</span><span>LKGG</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Основная навигация">
+      <a href="products.html">Продукты</a>
+      <a href="deposit.html">Вклад</a>
+      <a href="transfer.html">Переводы</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="themeToggle" aria-label="Переключить тему" title="Переключить тему">◐</button>
+      <button class="login-button" data-open-modal>Войти <span>↗</span></button>
+      <button class="menu-button" id="menuButton" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> Ташкент · цифровой банк</div>
+        <h1>Деньги<br><span>движутся</span><br>с тобой.</h1>
+        <p class="hero-text">Банк без лишнего шума. Карта, переводы и накопления в одном понятном ритме.</p>
+        <div class="hero-actions">
+          <button class="primary-button" data-open-modal>Стать клиентом <span>→</span></button>
+          <a class="text-link" href="products.html">Смотреть продукты <span>→</span></a>
+        </div>
+      </div>
+
+      <div class="orbit" aria-label="Преимущества банка">
+        <div class="orbit-ring ring-one"></div>
+        <div class="orbit-ring ring-two"></div>
+        <div class="bank-card">
+          <div class="card-top"><span>LKGG</span><span class="contactless">)))</span></div>
+          <div class="card-chip"></div>
+          <div class="card-number">8600&nbsp; 24••&nbsp; ••••&nbsp; 1907</div>
+          <div class="card-bottom"><span>YOUR NAME</span><b>UZCARD</b></div>
+        </div>
+        <div class="orbit-note note-one"><b>0 сум</b><span>обслуживание</span></div>
+        <div class="orbit-note note-two"><b>24/7</b><span>поддержка</span></div>
+        <div class="orbit-note note-three"><b>2 мин</b><span>на оформление</span></div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Курсы валют">
+      <div class="ticker-label">КУРС LKGG <span>●</span></div>
+      <div class="ticker-items">
+        <span>USD <b>12 640</b> <i>+0.12%</i></span>
+        <span>EUR <b>13 820</b> <i class="down">−0.08%</i></span>
+        <span>RUB <b>142.4</b> <i>+0.21%</i></span>
+      </div>
+      <span class="ticker-time">обновлено 10:24</span>
+    </section>
+
+    <section class="route-section section-shell">
+      <div class="section-heading">
+        <div><span class="section-number">01</span><span class="eyebrow">Выбери маршрут</span></div>
+        <h2>Каждая задача —<br>на своей странице.</h2>
+      </div>
+      <div class="route-grid">
+        <a href="products.html"><span>01</span><b>Карты и продукты</b><i>↗</i></a>
+        <a href="deposit.html"><span>02</span><b>Вклад и расчёт</b><i>↗</i></a>
+        <a href="transfer.html"><span>03</span><b>Быстрый перевод</b><i>↗</i></a>
+        <a href="contacts.html"><span>04</span><b>Офис и связь</b><i>↗</i></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo" href="#top"><span class="logo-mark">L</span><span>LKGG</span></a>
+    <p>© 2026 LKGG Concept Bank</p>
+    <p class="disclaimer">Важно: LKGG — вымышленный банк. Все названия, адреса, телефоны, курсы и условия на этом сайте придуманы для демонстрационного проекта.</p>
+  </footer>
+
+  <dialog class="modal" id="clientModal">
+    <button class="modal-close" id="modalClose" aria-label="Закрыть">×</button>
+    <div class="eyebrow">Новый клиент</div>
+    <h2>Начнём<br>знакомство.</h2>
+    <form id="clientForm">
+      <label>Как вас зовут?<input name="name" type="text" placeholder="Ваше имя" required></label>
+      <label>Номер телефона<input name="phone" type="tel" placeholder="+998 90 000 00 00" required></label>
+      <button class="primary-button wide" type="submit">Отправить заявку <span>→</span></button>
+      <p class="form-message" id="clientMessage" role="status"></p>
+    </form>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
